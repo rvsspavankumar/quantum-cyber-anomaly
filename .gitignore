@@ -1,0 +1,22 @@
+# Virtual environment
+qc-anomaly-env/
+venv/
+.env/
+
+# OS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Large/unnecessary data not tracked
+data/raw/
+data/interim/
+data/processed/
+
+# VS Code settings
+.vscode/
